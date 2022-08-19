@@ -1,6 +1,7 @@
 Welcome to the Air-BnB wiki!
 
 **Feature List**
+</br>
 Spots (full CRUD), Reviews (partial CR-D)
 
 **FrontEnd**
