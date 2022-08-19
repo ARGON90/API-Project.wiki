@@ -5,7 +5,7 @@ Feature List
 
 FrontEnd
 *Redux State State:
-`store = {
+store = {
     session: {},
     spots: {
         spotId: {
@@ -28,7 +28,7 @@ FrontEnd
         },
         optionalOrderedList: []
     }
-}`
+}
 
 
 BackEnd
