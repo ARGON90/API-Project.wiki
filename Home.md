@@ -1,7 +1,7 @@
-Welcome to the Air-BnB wiki!
+Welcome to my Air-BnB wiki!
 
 Feature List
-*Spots (full CRUD), Reviews (partial CR-D)
+*Spots (full CRUD), Reviews (partial CRUD: create, read, and delete)
 
 FrontEnd
 *Redux State State:
