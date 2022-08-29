@@ -1,11 +1,11 @@
 Welcome to my Air-BnB wiki!
 
-Feature List
+# Feature List
 *Spots (full CRUD), Reviews (partial CRUD: create, read, and delete)
 
-FrontEnd
+# FrontEnd
 *Redux State State:
-store = {
+# store = {
     session: {},
     spots: {
         spotId: {
