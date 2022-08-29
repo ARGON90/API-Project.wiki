@@ -5,7 +5,7 @@ Welcome to my Air-BnB wiki!
 
 # FrontEnd
 *Redux State State:
-# store = {
+store = {
     session: {},
     spots: {
         spotId: {
