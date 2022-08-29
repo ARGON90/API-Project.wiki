@@ -27,6 +27,8 @@ store = {
         updatedAt: {timestamp for spot updates}
         avgRating: {average of all spot's ratings, scale of 1-5}
         previewImage: {preview image url designated to spot}
+        firstName: {first name of spot owner}
+        lastName: {last name of spot owner}
         images: [{
            id: {unique image id}
            imageableid: {image id corresponding to spotId or reviewId}
