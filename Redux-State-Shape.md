@@ -9,7 +9,7 @@ store = {
               userName: {user's username upon signing up}
               email: {user's email}
                 },
-              }
+               }
      
     spots: {
         id: {unique spot id}
@@ -27,14 +27,16 @@ store = {
         updatedAt: {timestamp for spot updates}
         avgRating: {average of all spot's ratings, scale of 1-5}
         previewImage: {preview image url designated to spot}
-      images: [{
-        id: {unique image id}
-        imageableid: {image id corresponding to spotId or reviewId}
-        url: {url of image}
-        }]
-    
+        images: [{
+           id: {unique image id}
+           imageableid: {image id corresponding to spotId or reviewId}
+           url: {url of image}
+                 }]
+                }
+
     reviews:{
          Reviews: [{
+                {
              id: {unique review id}
              review: {review text designated to a spot by a user}
              stars: {given user's star rating of a spot, scale of 1-5}
